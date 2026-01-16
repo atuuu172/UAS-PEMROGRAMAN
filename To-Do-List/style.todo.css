@@ -1,0 +1,130 @@
+* {
+  box-sizing: border-box;
+}
+
+/* BACKGROUND UNGU PASTEL */
+body {
+  margin: 0;
+  font-family: "Segoe UI", Arial, sans-serif;
+  background: linear-gradient(135deg, #f3e8ff, #e9d5ff, #ddd6fe);
+  color: #2e1065;
+}
+
+/* HERO */
+.hero {
+  text-align: center;
+  padding: 50px 20px;
+}
+
+.hero h1 {
+  margin: 0;
+  font-size: 32px;
+}
+
+.hero p {
+  margin-top: 8px;
+  opacity: 0.8;
+}
+
+/* CONTAINER */
+.container {
+  max-width: 800px;
+  margin: auto;
+  padding: 20px;
+}
+
+/* CARD */
+.card {
+  background: rgba(255, 255, 255, 0.7);
+  backdrop-filter: blur(8px);
+  padding: 25px;
+  margin-bottom: 25px;
+  border-radius: 18px;
+  box-shadow: 0 10px 25px rgba(168, 85, 247, 0.25);
+}
+
+.card h2 {
+  margin-top: 0;
+  border-bottom: 1px solid #ddd6fe;
+  padding-bottom: 10px;
+}
+
+/* FORM */
+.todo-input {
+  display: flex;
+  gap: 10px;
+}
+
+input {
+  flex: 1;
+  padding: 12px;
+  border-radius: 10px;
+  border: 1px solid #ddd6fe;
+  outline: none;
+  background: #faf5ff;
+}
+
+/* BUTTON */
+button {
+  padding: 12px 16px;
+  border-radius: 10px;
+  border: none;
+  font-size: 14px;
+  font-weight: bold;
+  cursor: pointer;
+  background: linear-gradient(135deg, #c084fc, #a855f7);
+  color: white;
+  transition: transform 0.2s, box-shadow 0.2s;
+}
+
+button:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 8px 18px rgba(168, 85, 247, 0.5);
+}
+
+/* MESSAGE */
+#taskMessage {
+  margin-top: 10px;
+  font-weight: bold;
+}
+
+/* LIST */
+ul {
+  list-style: none;
+  padding: 0;
+}
+
+ul li {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-top: 10px;
+  padding: 10px;
+  background: #f5f3ff;
+  border-radius: 10px;
+  font-size: 14px;
+}
+
+ul li span {
+  cursor: pointer;
+}
+
+ul li.done span {
+  text-decoration: line-through;
+  opacity: 0.6;
+  color: #7c3aed;
+}
+
+ul li button {
+  background: #f472b6;
+  font-size: 12px;
+  padding: 6px 10px;
+}
+
+/* INFO */
+.task-info {
+  margin-top: 15px;
+  display: flex;
+  justify-content: space-between;
+  font-size: 14px;
+}

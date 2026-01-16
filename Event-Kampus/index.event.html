@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <title>Pendaftaran Event Kampus</title>
+  <link rel="stylesheet" href="style.event.css">
+</head>
+<body>
+
+  <div class="container">
+
+    <h1>Pendaftaran Event Kampus</h1>
+    <p class="subtitle">Seminar Teknologi Informasi</p>
+
+    <form id="registrationForm">
+
+      <input type="text" id="nama" placeholder="Nama Lengkap">
+
+      <input type="email" id="email" placeholder="Email">
+
+      <!-- NOMOR HP HANYA ANGKA -->
+      <input 
+        type="text" 
+        id="hp" 
+        placeholder="Nomor HP"
+        oninput="this.value = this.value.replace(/[^0-9]/g, '')"
+      >
+
+      <select id="kategori">
+        <option value="">Pilih Kategori</option>
+        <option value="Mahasiswa">Mahasiswa</option>
+        <option value="Umum">Umum</option>
+      </select>
+
+      <button type="submit">Daftar</button>
+
+    </form>
+
+    <p id="message"></p>
+    <p class="quota">
+      Jumlah Peserta: <span id="totalPeserta">0</span> / 50
+    </p>
+
+    <h2>Daftar Peserta</h2>
+    <ul id="listPeserta"></ul>
+
+  </div>
+
+  <script src="script.event.js"></script>
+</body>
+</html>

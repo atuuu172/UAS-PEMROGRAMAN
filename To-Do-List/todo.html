@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <title>IT Task Manager</title>
+  <link rel="stylesheet" href="style.todo.css">
+</head>
+<body>
+
+  <header class="hero">
+    <h1>IT Task Manager</h1>
+    <p>Manage your daily tasks efficiently</p>
+  </header>
+
+  <main class="container">
+    <section class="card">
+      <h2>Tambah Tugas</h2>
+
+      <div class="todo-input">
+        <input type="text" id="taskInput" placeholder="Nama tugas...">
+        <button id="addTaskBtn">Tambah</button>
+      </div>
+
+      <p id="taskMessage"></p>
+    </section>
+
+    <section class="card">
+      <h2>Daftar Tugas</h2>
+      <ul id="taskList"></ul>
+
+      <div class="task-info">
+        <p>Total Tugas: <span id="totalTask">0</span></p>
+        <p>Selesai: <span id="doneTask">0</span></p>
+      </div>
+    </section>
+  </main>
+
+  <script src="script.todo.js"></script>
+</body>
+</html>

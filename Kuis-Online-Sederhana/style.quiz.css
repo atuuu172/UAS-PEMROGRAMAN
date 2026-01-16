@@ -1,0 +1,112 @@
+* {
+  box-sizing: border-box;
+}
+
+/* BACKGROUND BIRU JAMRUD */
+body {
+  margin: 0;
+  font-family: "Segoe UI", Arial, sans-serif;
+  background: linear-gradient(135deg, #021024, #052659, #0b6e99);
+  color: #e6f6ff;
+}
+
+/* HEADER / HERO */
+.hero {
+  text-align: center;
+  padding: 60px 20px;
+}
+
+.hero h1 {
+  margin: 0;
+  font-size: 34px;
+  letter-spacing: 1px;
+}
+
+.hero p {
+  margin-top: 10px;
+  font-size: 15px;
+  opacity: 0.85;
+}
+
+/* CONTAINER */
+.container {
+  max-width: 900px;
+  margin: auto;
+  padding: 20px;
+}
+
+/* CARD */
+.card {
+  background: rgba(255, 255, 255, 0.08);
+  backdrop-filter: blur(8px);
+  padding: 30px;
+  margin-bottom: 30px;
+  border-radius: 18px;
+  box-shadow: 0 15px 40px rgba(0, 180, 216, 0.35);
+}
+
+/* SOAL */
+.card p {
+  font-weight: 600;
+  margin-top: 20px;
+}
+
+/* OPSI */
+label {
+  display: block;
+  margin: 8px 0;
+  cursor: pointer;
+  font-size: 14px;
+}
+
+input[type="radio"] {
+  margin-right: 8px;
+}
+
+/* BUTTON */
+button {
+  margin-top: 20px;
+  padding: 12px 20px;
+  border-radius: 10px;
+  border: none;
+  font-size: 14px;
+  font-weight: bold;
+  cursor: pointer;
+  color: #012a36;
+  background: linear-gradient(135deg, #00e5ff, #00b4d8);
+  transition: transform 0.2s, box-shadow 0.2s;
+}
+
+button:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 10px 25px rgba(0, 229, 255, 0.6);
+}
+
+/* BUTTON RESET */
+#resetBtn {
+  margin-left: 10px;
+  background: linear-gradient(135deg, #90dbf4, #48cae4);
+}
+
+/* RESULT */
+#quizResult {
+  margin-top: 25px;
+  font-size: 16px;
+  font-weight: bold;
+}
+
+/* RESPONSIVE */
+@media (max-width: 600px) {
+  .hero h1 {
+    font-size: 26px;
+  }
+
+  button {
+    width: 100%;
+    margin-top: 10px;
+  }
+
+  #resetBtn {
+    margin-left: 0;
+  }
+}
